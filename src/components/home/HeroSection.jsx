@@ -84,7 +84,7 @@ function ProfileImage() {
         )}
 
         <img
-          src="/images/foto de perfil.jpeg"
+          src="/images/foto-de-perfil.png"
           alt="Juliana Jacinto"
           loading="lazy"
           onLoad={() => setStatus("loaded")}
@@ -283,7 +283,7 @@ export default function HeroSection() {
           </div>
 
           {/* ── Coluna visual ─────────────────────────────────────────────── */}
-          <div style={{ animation: "heroFadeUp 0.8s ease-out 0.3s both" }}>
+          <div className="hidden lg:block" style={{ animation: "heroFadeUp 0.8s ease-out 0.3s both" }}>
             <ProfileVisual />
           </div>
         </div>
